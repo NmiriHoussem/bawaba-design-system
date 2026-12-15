@@ -9,11 +9,11 @@
 
 ![Bawaba, the Higher Education concept](docs/images/higher-education-portal.png)
 
-**Bawaba** is an open design system for the websites and online services of Tunisian public institutions, in two versions:
+**Bawaba** is a proposal to modernise and bring together the design of Tunisian public websites and online services: one open, shared design system, augmented by AI, that designers and developers can use from the first sketch to the finished page.
 
-| | **AI version** | **Figma version** |
+| | **For developers and AI agents** | **For designers** |
 |---|---|---|
-| For | developers, webmasters, AI agents | designers |
+| Who | developers, webmasters, AI agents | designers |
 | What you get | `DESIGN.md`, tokens, CSS + JS components, a **Claude skill** and a **Claude plugin** | 23 colour variables in two modes, 18 text styles, 34 component sets, page templates, in one **Figma library** |
 | Start | read [`DESIGN.md`](DESIGN.md) | read [`docs/figma.md`](docs/figma.md) |
 
@@ -23,7 +23,11 @@
 
 ## Why
 
-Tunisian public websites each look different. A citizen cannot tell an official service from a copy, and every ministry pays to redesign the same header, the same form, the same error message. Bawaba gives them one shared, accessible, bilingual interface, built from things every Tunisian already recognises:
+Many ministries, municipalities and public bodies have already put useful services online. Bawaba is an invitation to take the next step together: a common foundation that each institution can build on, so a citizen finds the same familiar layout from one service to the next, and every team can reuse the same header, form and messages instead of starting from zero.
+
+It is AI-augmented by design. The same rules live in a Figma library for designers, in code for developers, and in a Claude skill that helps anyone design, build or review a page while staying consistent with the system.
+
+It is built from things every Tunisian already recognises:
 
 - **The letterhead**: French on the left, Arabic on the right, the emblem in the middle
 - **The eight CIN boxes** of every paper form
@@ -75,13 +79,13 @@ Open them in a browser; they run from this folder with no build step.
 const { Letterhead, CinField, Stamp } = window.Bawaba; // types in components/bawaba.d.ts
 ```
 
-### With Claude (AI version)
+### With Claude
 
 - **Claude Code plugin:** `/plugin marketplace add NmiriHoussem/bawaba-design-system`, then `/plugin install bawaba@bawaba`. Commands: `/bawaba:page`, `/bawaba:form`, `/bawaba:audit`.
 - **Claude skill (claude.ai):** download [`bawaba.skill`](bawaba.skill) from this repository and upload it in Settings → Capabilities → Skills, then ask: «صمّم صفحة مطلب منحة جامعية بنظام بوابة».
 - **Any other AI agent:** point it at [`DESIGN.md`](DESIGN.md) and [`AGENTS.md`](AGENTS.md).
 
-### In Figma (Figma version)
+### In Figma
 
 Duplicate the Bawaba Figma library (link coming with the Community release) and install IBM Plex Sans Arabic from `components/fonts/ttf/`, see [`docs/figma.md`](docs/figma.md). Variables can also be imported from [`tokens/figma/`](tokens/figma) (W3C design-token JSON, one file per mode).
 
@@ -98,7 +102,7 @@ tokens/                tokens.json · tokens.css · figma/ (design-token JSON fo
 components/            fonts.css · fonts/ (IBM Plex Sans Arabic) · bawaba.css · bawaba.js · bawaba-mount.js · bawaba.d.ts · assets/
 docs/                  components · content and glossary · language and RTL · adoption guide · heritage · figma
 examples/              the Higher Education concept, runnable
-plugins/bawaba/        Claude plugin: skill + commands (AI version)
+plugins/bawaba/        Claude plugin: skill + commands
 .claude-plugin/        marketplace entry, so the repo installs as a Claude plugin
 bawaba.skill           the same skill packaged for claude.ai
 ```
