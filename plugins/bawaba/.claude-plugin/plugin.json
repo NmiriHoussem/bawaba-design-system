@@ -1,0 +1,8 @@
+{
+  "name": "bawaba",
+  "version": "2.0.0",
+  "description": "Design and audit Tunisian public-service pages with the Bawaba design system (بوابة): Arabic first, bilingual, phone first, WCAG 2.2 AA.",
+  "author": { "name": "Houssem Nmiri" },
+  "license": "MIT",
+  "keywords": ["design-system", "tunisia", "arabic", "rtl", "government", "accessibility"]
+}

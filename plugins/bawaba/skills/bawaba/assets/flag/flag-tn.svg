@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="600" height="400" role="img" aria-label="Drapeau de la République tunisienne, علم الجمهورية التونسية">
+<!-- Geometry per Organic Law 99-56 (30 June 1999). Length 300 units. -->
+<rect width="300" height="200" fill="#C8102E"/>
+<circle cx="150.0" cy="100.0" r="50.0" fill="#FFFFFF"/>
+<circle cx="150.0" cy="100.0" r="37.5" fill="#C8102E"/>
+<circle cx="160.0" cy="100.0" r="30.0" fill="#FFFFFF"/>
+<polygon points="137.500,100.000 153.047,105.052 153.047,121.399 162.656,108.174 178.203,113.225 168.594,100.000 178.203,86.775 162.656,91.826 153.047,78.601 153.047,94.948" fill="#C8102E"/>
+</svg>

@@ -1,0 +1,83 @@
+/* Bawaba, tokens.css, compiled from tokens/tokens.json. Load before components/bawaba.css. */
+:root, [data-theme="light"] {
+  --jir: #F4F0E6;
+  --waraq: #FFFDF7;
+  --waraq-deep: #EAE4D6;
+  --ink: #1C1A16;
+  --ink-muted: #57524A;
+  --line: #D6CEBD;
+  --line-strong: #847C6C;
+  --ahmar: #C8102E;
+  --azreg: #0B4F9C;
+  --azreg-deep: #083A73;
+  --on-azreg: #FFFFFF;
+  --akhdher: #1E6A45;
+  --asfer: #855500;
+  --qarmez: #A61B1B;
+  --nuit: #10233A;
+  --on-nuit: #F4F0E6;
+  --on-nuit-muted: #B8C2CF;
+  --focus: #1C1A16;
+  --zellij-glaze: #FBF7EC;
+  --zellij-cobalt: #1F4E9A;
+  --zellij-green: #2E7D5B;
+  --zellij-ochre: #E3A72F;
+  --zellij-manganese: #4A2C2A;
+}
+[data-theme="dark"] {
+  --jir: #121110;
+  --waraq: #1C1A17;
+  --waraq-deep: #0C0B0A;
+  --ink: #F1ECE2;
+  --ink-muted: #B5AE9F;
+  --line: #34302A;
+  --line-strong: #857E70;
+  --ahmar: #D7193A;
+  --azreg: #86B6EE;
+  --azreg-deep: #B4D2F5;
+  --on-azreg: #08182C;
+  --akhdher: #7CC59A;
+  --asfer: #E9B44C;
+  --qarmez: #FF8F84;
+  --nuit: #0B1726;
+  --on-nuit: #F1ECE2;
+  --on-nuit-muted: #B8C2CF;
+  --focus: #F2C14E;
+  --zellij-glaze: #FBF7EC;
+  --zellij-cobalt: #1F4E9A;
+  --zellij-green: #2E7D5B;
+  --zellij-ochre: #E3A72F;
+  --zellij-manganese: #4A2C2A;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-none: 0px;
+  --radius-control: 3px;
+  --radius-full: 9999px;
+  --container-max: 1120px;
+  --measure: 66ch;
+  --target-min: 44px;
+  --control-height: 48px;
+  --frieze-height: 32px;
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", Tahoma, system-ui, sans-serif;
+  --font-display: "Reem Kufi", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+.display-xl { font-family: var(--font-display); font-size: 64px; line-height: 88px; font-weight: 500; }
+.display-l { font-family: var(--font-display); font-size: 40px; line-height: 56px; font-weight: 500; }
+.heading-1 { font-family: var(--font-sans); font-size: 32px; line-height: 44px; font-weight: 600; }
+.heading-2 { font-family: var(--font-sans); font-size: 24px; line-height: 36px; font-weight: 600; }
+.heading-3 { font-family: var(--font-sans); font-size: 19px; line-height: 30px; font-weight: 600; }
+.body-l { font-family: var(--font-sans); font-size: 19px; line-height: 32px; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 28px; font-weight: 400; }
+.body-s { font-family: var(--font-sans); font-size: 14px; line-height: 24px; font-weight: 400; }
+.label { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 500; }
+.field-number { font-family: var(--font-mono); font-size: 13px; line-height: 24px; font-weight: 400; }
+.reference { font-family: var(--font-mono); font-size: 15px; line-height: 24px; font-weight: 500; }

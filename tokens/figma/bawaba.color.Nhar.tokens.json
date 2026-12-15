@@ -1,0 +1,137 @@
+{
+  "color": {
+    "surface": {
+      "jir": {
+        "$type": "color",
+        "$value": "#F4F0E6",
+        "$description": "جير: lime whitewash. The page ground. Warm, never a cold grey."
+      },
+      "waraq": {
+        "$type": "color",
+        "$value": "#FFFDF7",
+        "$description": "ورق: paper. Forms, the letterhead, lists, anything the citizen fills in or reads closely."
+      },
+      "waraq-deep": {
+        "$type": "color",
+        "$value": "#EAE4D6",
+        "$description": "Paper in shadow: row hover, read-only values, the CIN comb cells."
+      }
+    },
+    "ink": {
+      "default": {
+        "$type": "color",
+        "$value": "#1C1A16",
+        "$description": "حبر: all text, rules and form borders that must be seen. ≥13.7:1 on jir, waraq and waraq-deep in both themes."
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#57524A",
+        "$description": "Hints, field numbers, metadata on jir, waraq and waraq-deep (≥6.1:1 both themes)."
+      }
+    },
+    "line": {
+      "default": {
+        "$type": "color",
+        "$value": "#D6CEBD",
+        "$description": "Hairlines between rows and sections. Decorative only."
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#847C6C",
+        "$description": "Input, checkbox and radio borders on jir and waraq (≥3.2:1 both themes)."
+      }
+    },
+    "identity": {
+      "ahmar": {
+        "$type": "color",
+        "$value": "#C8102E",
+        "$description": "أحمر: flag red, Pantone 186 C. The flag and the emblem only. Never an action, never an error, never a decoration."
+      }
+    },
+    "action": {
+      "azreg": {
+        "$type": "color",
+        "$value": "#0B4F9C",
+        "$description": "أزرق: Sidi Bou Said door blue. The one action colour: primary buttons, links, the current step. As text ≥6.3:1 light, ≥8.2:1 dark."
+      },
+      "azreg-deep": {
+        "$type": "color",
+        "$value": "#083A73",
+        "$description": "Hover and pressed states of azreg; visited links."
+      },
+      "on-azreg": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Text on an azreg fill (8.0:1 light, 8.4:1 dark)."
+      }
+    },
+    "status": {
+      "akhdher": {
+        "$type": "color",
+        "$value": "#1E6A45",
+        "$description": "أخضر: the green of Tunis tiles. Ink of the 'accepted' stamp and the done lozenge. Never a fill behind text."
+      },
+      "asfer": {
+        "$type": "color",
+        "$value": "#855500",
+        "$description": "أصفر: ochre. Ink of 'pending' and 'attention'. ≥5:1 as text on every ground."
+      },
+      "qarmez": {
+        "$type": "color",
+        "$value": "#A61B1B",
+        "$description": "قرمز: crimson ink, deeper than the flag. Errors and the 'refused' stamp, always with the word خطأ / Erreur."
+      }
+    },
+    "night": {
+      "nuit": {
+        "$type": "color",
+        "$value": "#10233A",
+        "$description": "The night over the Gulf of Tunis. Ground of the official strip and the footer."
+      },
+      "on-nuit": {
+        "$type": "color",
+        "$value": "#F4F0E6",
+        "$description": "Text on nuit (≥13.9:1)."
+      },
+      "on-nuit-muted": {
+        "$type": "color",
+        "$value": "#B8C2CF",
+        "$description": "Secondary text and links on nuit (≥8.8:1)."
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "#1C1A16",
+        "$description": "Keyboard focus: 3px solid outline, 3px offset, on every control. ≥10:1 on every ground. On nuit it becomes on-nuit."
+      }
+    },
+    "zellij": {
+      "glaze": {
+        "$type": "color",
+        "$value": "#FBF7EC",
+        "$description": "The white glaze of a Qallaline tile. Ground of the frieze only, the same in both themes, as ceramic does not change at night."
+      },
+      "cobalt": {
+        "$type": "color",
+        "$value": "#1F4E9A",
+        "$description": "Qallaline cobalt. Frieze, cover and empty states only."
+      },
+      "green": {
+        "$type": "color",
+        "$value": "#2E7D5B",
+        "$description": "Qallaline copper green. Frieze, cover and empty states only."
+      },
+      "ochre": {
+        "$type": "color",
+        "$value": "#E3A72F",
+        "$description": "Qallaline ochre yellow. Frieze, cover and empty states only; never text."
+      },
+      "manganese": {
+        "$type": "color",
+        "$value": "#4A2C2A",
+        "$description": "Qallaline manganese brown, the outline colour of the tiles. Frieze and cover only."
+      }
+    }
+  }
+}

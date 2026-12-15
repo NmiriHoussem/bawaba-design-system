@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[اسم الصفحة] · [اسم المؤسسة]</title>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/bawaba.css">
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="../assets/bawaba.js"></script>
+<script defer src="../assets/bawaba-mount.js"></script>
+<style>body{margin:0}</style>
+</head>
+<body>
+<!-- Concept line: keep ONLY if this is not the institution's own official project -->
+<div style="background: var(--ink); color: var(--jir); font-size: 13px; line-height: 20px; text-align: center; padding: 6px 16px;">نموذج تصميم تجريبي، ليس موقعًا رسميًا · Concept, not an official site</div>
+
+<div data-bw="OfficialBanner" data-props='{"lang":"ar"}'></div>
+<div data-bw="Letterhead" data-props='{"lang":"ar","ministry":{"ar":"[اسم المؤسسة بالعربية]","fr":"[Nom de l’institution en français]"},"nav":[{"label":"الخدمات","current":true},{"label":"الإعلانات"},{"label":"اتصل بنا"}]}'></div>
+
+<main style="max-width: var(--container-max); margin: 0 auto; padding: var(--space-7) var(--space-6) var(--space-8); display: grid; gap: var(--space-6);">
+  <div data-bw="Breadcrumb" data-props='{"items":[{"label":"الرئيسية","href":"#"},{"label":"[الصفحة الحالية]"}]}'></div>
+  <h1 class="heading-1" style="margin: 0;">[عنوان الصفحة: المهمة كما يقولها المواطن]</h1>
+  <p class="body-l" style="margin: 0; max-width: var(--measure);">[ما يمكن للمواطن فعله هنا، ثم الشروط]</p>
+  <!-- content: Note, ServiceRegister, numbered fields + Steps, or Stamp + reference, per DESIGN.md §8 -->
+</main>
+
+<div data-bw="Footer" data-props='{"lang":"ar","ministry":{"ar":"[اسم المؤسسة بالعربية]","fr":"[Nom de l’institution]"},"links":[{"label":"إمكانية النفاذ"},{"label":"حماية المعطيات الشخصية"},{"label":"اتصل بنا"}],"legal":"© 2026 الجمهورية التونسية"}'></div>
+</body>
+</html>

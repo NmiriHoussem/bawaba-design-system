@@ -1,0 +1,12 @@
+{
+  "name": "bawaba",
+  "owner": { "name": "Houssem Nmiri" },
+  "metadata": { "description": "Bawaba, open design system for Tunisian public services" },
+  "plugins": [
+    {
+      "name": "bawaba",
+      "source": "./plugins/bawaba",
+      "description": "Design and audit Tunisian public-service pages with the Bawaba design system: Arabic first, bilingual letterhead, CIN comb, memo notes, stamp, Qallaline frieze."
+    }
+  ]
+}
