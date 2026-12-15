@@ -7,15 +7,15 @@
 
 </div>
 
-![Bawaba, AI version and Figma version](docs/images/launch.png)
+![Bawaba, the Higher Education concept](docs/images/higher-education-portal.png)
 
 **Bawaba** is an open design system for the websites and online services of Tunisian public institutions, in two versions:
 
 | | **AI version** | **Figma version** |
 |---|---|---|
 | For | developers, webmasters, AI agents | designers |
-| What you get | `DESIGN.md`, tokens, CSS + JS components, a **Claude skill** and a **Claude plugin** | 23 colour variables in two modes, 11 text styles, 18 components, a page template, built by one **Figma plugin** |
-| Start | read [`DESIGN.md`](DESIGN.md) | run [`figma-plugin/`](figma-plugin/README.md) |
+| What you get | `DESIGN.md`, tokens, CSS + JS components, a **Claude skill** and a **Claude plugin** | 23 colour variables in two modes, 18 text styles, 34 component sets, page templates, in one **Figma library** |
+| Start | read [`DESIGN.md`](DESIGN.md) | read [`docs/figma.md`](docs/figma.md) |
 
 > Independent community proposal. Not issued or endorsed by the Government of the Republic of Tunisia.
 
@@ -77,13 +77,13 @@ const { Letterhead, CinField, Stamp } = window.Bawaba; // types in components/ba
 
 ### With Claude (AI version)
 
-- **Claude Code plugin:** `/plugin marketplace add <your-github>/bawaba`, then `/plugin install bawaba@bawaba`. Commands: `/bawaba:page`, `/bawaba:form`, `/bawaba:audit`.
+- **Claude Code plugin:** `/plugin marketplace add NmiriHoussem/bawaba-design-system`, then `/plugin install bawaba@bawaba`. Commands: `/bawaba:page`, `/bawaba:form`, `/bawaba:audit`.
 - **Claude skill (claude.ai):** upload `bawaba.skill` in Settings → Capabilities → Skills, then ask: «صمّم صفحة مطلب منحة جامعية بنظام بوابة».
 - **Any other AI agent:** point it at [`DESIGN.md`](DESIGN.md) and [`AGENTS.md`](AGENTS.md).
 
 ### In Figma (Figma version)
 
-Run the builder plugin in an empty file, see [`figma-plugin/README.md`](figma-plugin/README.md). Variables can also be imported from [`tokens/figma/`](tokens/figma) (W3C design-token JSON, one file per mode).
+Duplicate the Bawaba Figma library (link coming with the Community release) and install IBM Plex Sans Arabic from `components/fonts/ttf/`, see [`docs/figma.md`](docs/figma.md). Variables can also be imported from [`tokens/figma/`](tokens/figma) (W3C design-token JSON, one file per mode).
 
 ## For ministries
 
@@ -98,7 +98,6 @@ tokens/                tokens.json · tokens.css · figma/ (design-token JSON fo
 components/            fonts.css · fonts/ (IBM Plex Sans Arabic) · bawaba.css · bawaba.js · bawaba-mount.js · bawaba.d.ts · assets/
 docs/                  components · content and glossary · language and RTL · adoption guide · heritage · figma
 examples/              the Higher Education concept, runnable
-figma-plugin/          Bawaba builder (Figma version)
 plugins/bawaba/        Claude plugin: skill + commands (AI version)
 .claude-plugin/        marketplace entry, so the repo installs as a Claude plugin
 ```
