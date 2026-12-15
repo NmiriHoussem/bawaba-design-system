@@ -12,6 +12,7 @@ Bawaba is an open design system for Tunisian public institutions. Everything you
 - `references/language.md`: Arabic/French/English, RTL, bidi of numbers, Tunisian month names.
 - `references/content.md`: plain Arabic rules, the AR/FR/EN glossary, error message patterns, counting, money, SMS. **Read it before you write any text.**
 - `references/heritage.md`: why each colour and shape exists (use it when explaining the design).
+- `references/figma.md`: the Figma library map, naming and fonts (use it when designing or reviewing in Figma).
 - `assets/`: `fonts.css` (IBM Plex Sans Arabic, local), `tokens.css`, `bawaba.css`, `bawaba.js` (React components on `window.Bawaba`), `bawaba-mount.js` (mount from HTML), `bawaba.d.ts` (props), `flag/` (flag and emblem SVG).
 - `assets/fonts/`: IBM Plex Sans Arabic 400, 500 and 600: WOFF2 for the web, `ttf/` to install on a computer for Figma, `OFL.txt` (SIL Open Font License 1.1, free for any use, keep the licence with the files).
 - `templates/page.html`: a starter page with the right head and the page skeleton.

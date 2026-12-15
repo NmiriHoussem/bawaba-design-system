@@ -78,7 +78,7 @@ const { Letterhead, CinField, Stamp } = window.Bawaba; // types in components/ba
 ### With Claude (AI version)
 
 - **Claude Code plugin:** `/plugin marketplace add NmiriHoussem/bawaba-design-system`, then `/plugin install bawaba@bawaba`. Commands: `/bawaba:page`, `/bawaba:form`, `/bawaba:audit`.
-- **Claude skill (claude.ai):** upload `bawaba.skill` in Settings → Capabilities → Skills, then ask: «صمّم صفحة مطلب منحة جامعية بنظام بوابة».
+- **Claude skill (claude.ai):** download [`bawaba.skill`](bawaba.skill) from this repository and upload it in Settings → Capabilities → Skills, then ask: «صمّم صفحة مطلب منحة جامعية بنظام بوابة».
 - **Any other AI agent:** point it at [`DESIGN.md`](DESIGN.md) and [`AGENTS.md`](AGENTS.md).
 
 ### In Figma (Figma version)
@@ -100,6 +100,7 @@ docs/                  components · content and glossary · language and RTL ·
 examples/              the Higher Education concept, runnable
 plugins/bawaba/        Claude plugin: skill + commands (AI version)
 .claude-plugin/        marketplace entry, so the repo installs as a Claude plugin
+bawaba.skill           the same skill packaged for claude.ai
 ```
 
 ## Principles
