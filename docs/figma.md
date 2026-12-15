@@ -4,7 +4,7 @@ Bawaba in Figma is the same system as the code: same token names, same component
 
 ## Two ways to get it
 
-1. **The library (recommended).** Duplicate the Bawaba Figma library (link coming with the Community release). It has the variables, text styles, every component and the page templates. Install the IBM Plex Sans Arabic files from `components/fonts/ttf/` first.
+1. **The library (recommended).** Duplicate the [Bawaba Figma library](https://www.figma.com/community/file/1714792944412434400). It has the variables, text styles, every component and the page templates. Install the IBM Plex Sans Arabic files from `components/fonts/ttf/` first.
 2. **Variables only.** Import the three files in `tokens/figma/`: `bawaba.color.Nhar.tokens.json`, `bawaba.color.Lil.tokens.json` and `bawaba.dimensions.tokens.json` (W3C design-token format) with Figma's variable import or a tokens plugin, then build components by hand from the component sheets.
 
 ## Naming

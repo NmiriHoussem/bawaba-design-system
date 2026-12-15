@@ -15,7 +15,7 @@
 |---|---|---|
 | Who | developers, webmasters, AI agents | designers |
 | What you get | `DESIGN.md`, tokens, CSS + JS components, a **Claude skill** and a **Claude plugin** | 23 colour variables in two modes, 18 text styles, 34 component sets, page templates, in one **Figma library** |
-| Start | read [`DESIGN.md`](DESIGN.md) | read [`docs/figma.md`](docs/figma.md) |
+| Start | read [`DESIGN.md`](DESIGN.md) | duplicate the [Figma library](https://www.figma.com/community/file/1714792944412434400) |
 
 > Independent community proposal. Not issued or endorsed by the Government of the Republic of Tunisia.
 
@@ -87,7 +87,7 @@ const { Letterhead, CinField, Stamp } = window.Bawaba; // types in components/ba
 
 ### In Figma
 
-Duplicate the Bawaba Figma library (link coming with the Community release) and install IBM Plex Sans Arabic from `components/fonts/ttf/`, see [`docs/figma.md`](docs/figma.md). Variables can also be imported from [`tokens/figma/`](tokens/figma) (W3C design-token JSON, one file per mode).
+Duplicate the [Bawaba Figma library](https://www.figma.com/community/file/1714792944412434400) and install IBM Plex Sans Arabic from `components/fonts/ttf/`, see [`docs/figma.md`](docs/figma.md). Variables can also be imported from [`tokens/figma/`](tokens/figma) (W3C design-token JSON, one file per mode).
 
 ## For ministries
 
